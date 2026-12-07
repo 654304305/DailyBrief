@@ -121,7 +121,7 @@ DailyBrief/
 - 新闻、资讯与游戏数据来自 60s API、橘鸦 AI 早报、IT 之家、Steam，版权归各自所有。
 - 农历计算：[6tail/lunar-python](https://github.com/6tail/lunar-python)。
 - 字体：gsuid_core 自带的 MiSans。
-- 代码与版式设计：由 [Claude](https://claude.com/claude-code)（Anthropic）协助编写。
+- 代码与版式设计：由 Claude（Anthropic）协助编写。
 
 ## 许可
 
