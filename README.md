@@ -125,4 +125,4 @@ DailyBrief/
 
 ## 许可
 
-代码以 [MIT](LICENSE) 许可发布。`assets/header.jpg` 是头图素材，不在 MIT 许可范围内；转载或另作他用前请先联系作者。
+代码以 [MIT](LICENSE) 许可发布。
