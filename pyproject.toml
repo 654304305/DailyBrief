@@ -1,0 +1,17 @@
+[project]
+name = "DailyBrief"
+version = "0.1.0"
+description = "gsuid_core 每日日报：60 秒看世界、AI 资讯、IT 资讯、新游戏汇成一张图定时推送"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "654304305"}]
+
+[project.urls]
+Homepage = "https://github.com/654304305/DailyBrief"
+dependencies = [
+    "lunar_python>=1.4.4",
+]
+
+[tool.ruff]
+line-length = 120
